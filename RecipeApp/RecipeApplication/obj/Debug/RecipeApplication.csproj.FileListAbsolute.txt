@@ -1,0 +1,10 @@
+C:\Users\erens\Desktop\RecipeApplication\RecipeApplication\bin\Debug\RecipeApplication.exe.config
+C:\Users\erens\Desktop\RecipeApplication\RecipeApplication\bin\Debug\RecipeApplication.exe
+C:\Users\erens\Desktop\RecipeApplication\RecipeApplication\bin\Debug\RecipeApplication.pdb
+C:\Users\erens\Desktop\RecipeApplication\RecipeApplication\obj\Debug\RecipeApplication.csproj.AssemblyReference.cache
+C:\Users\erens\Desktop\RecipeApplication\RecipeApplication\obj\Debug\RecipeApplication.Form1.resources
+C:\Users\erens\Desktop\RecipeApplication\RecipeApplication\obj\Debug\RecipeApplication.Properties.Resources.resources
+C:\Users\erens\Desktop\RecipeApplication\RecipeApplication\obj\Debug\RecipeApplication.csproj.GenerateResource.cache
+C:\Users\erens\Desktop\RecipeApplication\RecipeApplication\obj\Debug\RecipeApplication.csproj.CoreCompileInputs.cache
+C:\Users\erens\Desktop\RecipeApplication\RecipeApplication\obj\Debug\RecipeApplication.exe
+C:\Users\erens\Desktop\RecipeApplication\RecipeApplication\obj\Debug\RecipeApplication.pdb
